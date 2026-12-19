@@ -1,0 +1,335 @@
+{
+  "completed": true,
+  "source": {
+    "manifest_sha256": "c166ca81b91a0aee3d6bd1da508aad4d0a83c277d7e12215ea7f4bfdb7626f0c",
+    "model_sha256": "d016d8daf43510eee1e0e383258e78b92de10a3c96dfa9a187549d8d883afc2d",
+    "source_bundle": "bundle_90bb371ca04e44ce881533fecf8736bb.pup",
+    "source_bundle_sha256": "77f760d2294dad40d3929763d96343efb58dbcddf43d0ed5a8c74f64a44e30cf",
+    "views": 161
+  },
+  "processed_pairs": 660326935,
+  "expected_pairs": 660326935,
+  "processed_partitions": 128,
+  "exact_zero_cross_blocks": 199179,
+  "defined_normalized_strengths": 660325706,
+  "exact_zero_defined_strengths": 197950,
+  "undefined_zero_diagonal_pairs": 1229,
+  "above_one_roundoff": 0,
+  "positive_strength_below_log_floor": 735169,
+  "raw_histogram_underflow": 0,
+  "raw_histogram_overflow": 0,
+  "pairs_above_diagonal_floor": 660314352,
+  "coincident_centers": 0,
+  "maximum_raw_norm": 1580341.2018384228,
+  "maximum_normalized_strength": 0.9998041124424851,
+  "thresholds": {
+    "0.1": {
+      "pairs": 2596091,
+      "fraction_of_defined": 0.0039315310253876445
+    },
+    "0.3": {
+      "pairs": 342469,
+      "fraction_of_defined": 0.0005186364802826561
+    },
+    "0.5": {
+      "pairs": 84752,
+      "fraction_of_defined": 0.00012834878186614168
+    },
+    "0.8": {
+      "pairs": 12646,
+      "fraction_of_defined": 1.915115508164088e-05
+    }
+  },
+  "num_gaussians": 565948,
+  "zero_diagonal_gaussians": 1114,
+  "diagonal_norm_floor": 1.226783929910864e-05,
+  "gaussians_with_nonzero_normalized_interactions": 564834,
+  "stored_partner_count_quantiles": {
+    "0": 0.0,
+    "0.01": 48.0,
+    "0.1": 172.0,
+    "0.25": 584.0,
+    "0.5": 1231.0,
+    "0.75": 2212.0,
+    "0.9": 5561.0,
+    "0.99": 17734.530000000028,
+    "1": 486366.0
+  },
+  "nonzero_partner_count_quantiles": {
+    "0": 0.0,
+    "0.01": 48.0,
+    "0.1": 172.0,
+    "0.25": 584.0,
+    "0.5": 1230.0,
+    "0.75": 2211.0,
+    "0.9": 5559.0,
+    "0.99": 17731.530000000028,
+    "1": 486354.0
+  },
+  "strongest_interaction_quantiles": {
+    "0": 0.006945920948310183,
+    "0.01": 0.07750469054449055,
+    "0.1": 0.1487677829260403,
+    "0.25": 0.19920770337183807,
+    "0.5": 0.27365055572278707,
+    "0.75": 0.385477637837338,
+    "0.9": 0.5431898208778748,
+    "0.99": 0.9081353532493749,
+    "1": 0.9998041124424851
+  },
+  "top_one_squared_strength_share_quantiles": {
+    "0": 0.006936193966809714,
+    "0.01": 0.06678733846466317,
+    "0.1": 0.1207622209024089,
+    "0.25": 0.16544442727354214,
+    "0.5": 0.23232730169647392,
+    "0.75": 0.329011488010139,
+    "0.9": 0.45085298695586323,
+    "0.99": 0.7348934694448055,
+    "1": 0.9974468572663737
+  },
+  "top_five_squared_strength_share_quantiles": {
+    "0": 0.025287868400402806,
+    "0.01": 0.24592139253751485,
+    "0.1": 0.4029859804551707,
+    "0.25": 0.5129208939554224,
+    "0.5": 0.6319688165645101,
+    "0.75": 0.74664509828269,
+    "0.9": 0.8448898934956076,
+    "0.99": 0.9617011428229075,
+    "1": 1.0
+  },
+  "elapsed_seconds": 1232.7783161099942,
+  "input_bytes": 100371223430,
+  "method": {
+    "relative_strength": "||H_ij||_F/sqrt(||H_ii||_F ||H_jj||_F)",
+    "size_relative_distance": "||mu_i-mu_j||/sqrt(trace(Sigma_i)+trace(Sigma_j))",
+    "concentration": "sum of top-k r_ij^2 / sum of all defined r_ij^2, per Gaussian",
+    "population": "All stored unordered pair records in the completed bundle, including exact-zero records; not all possible Gaussian pairs.",
+    "parameters": "Native-PUP world XYZ and log-scale XYZ derivative Gram blocks; not the exact nonlinear loss Hessian.",
+    "sampling": "None. All stored pairs processed. No comparison with earlier methods.",
+    "thresholds": "Descriptive strength cutoffs, not validated pruning/merging rules.",
+    "units": "Raw/normalized Frobenius strengths retain the chosen parameter coordinate weighting; they are not invariant to reparameterization."
+  },
+  "limitations": [
+    "Native derivative mode reproduces the installed PUP arithmetic, including its documented RGB-loop convention.",
+    "Cross blocks were summed across cameras; per-view consistency and co-occurrence counts cannot be recovered.",
+    "Large interaction or concentration is not proof of safe deletion, merging or an actual loss change.",
+    "Excluded/nonstored pairs are not included in conditional spatial distributions.",
+    "Scene projections include all Gaussian centers; zoom windows, if shown, explicitly report their exclusions."
+  ],
+  "possible_unordered_id_pairs": 160148286378,
+  "stored_pair_fraction_of_possible": 0.0041232219834149335,
+  "mean_stored_partners_per_gaussian": 2333.5251118477318,
+  "relative_strength_quantile_brackets": {
+    "0.01": [
+      1.7782794100389227e-11,
+      2.1544346900318868e-11
+    ],
+    "0.1": [
+      3.1622776601683795e-09,
+      3.831186849557277e-09
+    ],
+    "0.25": [
+      4.641588833612773e-08,
+      5.6234132519034905e-08
+    ],
+    "0.5": [
+      1e-06,
+      1.2115276586285875e-06
+    ],
+    "0.75": [
+      3.1622776601683795e-05,
+      3.831186849557285e-05
+    ],
+    "0.9": [
+      0.0005623413251903491,
+      0.0006812920690579594
+    ],
+    "0.95": [
+      0.0031622776601683794,
+      0.0038311868495572773
+    ],
+    "0.99": [
+      0.03831186849557277,
+      0.046415888336127725
+    ],
+    "0.999": [
+      0.21544346900318778,
+      0.2610157215682533
+    ]
+  },
+  "concentration_fractions": {
+    "top_1_share_ge_0.1": 0.9481900877071847,
+    "top_1_share_ge_0.5": 0.06882907190431171,
+    "top_1_share_ge_0.9": 0.0010781928849892181,
+    "top_5_share_ge_0.1": 0.999904396690001,
+    "top_5_share_ge_0.5": 0.7719754830622803,
+    "top_5_share_ge_0.9": 0.047066925857862665
+  },
+  "distance_quantile_brackets": {
+    "world": {
+      "all_stored": {
+        "0.5": {
+          "lower": 1.9184473130859205,
+          "upper": 2.3242519814272344
+        },
+        "0.9": {
+          "lower": 5.007449097178855,
+          "upper": 6.066663080412007
+        },
+        "0.99": {
+          "lower": 10.78822204356694,
+          "upper": 13.070229393218849
+        }
+      },
+      "r_ge_0.1": {
+        "0.5": {
+          "lower": 0.028158955610674215,
+          "upper": 0.03411535356045493
+        },
+        "0.9": {
+          "lower": 0.13070229392957483,
+          "upper": 0.15834944414201538
+        },
+        "0.99": {
+          "lower": 0.5007449097128788,
+          "upper": 0.6066663080351337
+        }
+      },
+      "r_ge_0.3": {
+        "0.5": {
+          "lower": 0.01583494441404318,
+          "upper": 0.019184473130475575
+        },
+        "0.9": {
+          "lower": 0.0734993011735918,
+          "upper": 0.08904643626175338
+        },
+        "0.99": {
+          "lower": 0.2815895561095582,
+          "upper": 0.341153535607961
+        }
+      },
+      "r_ge_0.5": {
+        "0.5": {
+          "lower": 0.008904643626086303,
+          "upper": 0.010788222043243296
+        },
+        "0.9": {
+          "lower": 0.03411535356045493,
+          "upper": 0.041331694422418894
+        },
+        "0.99": {
+          "lower": 0.15834944414201538,
+          "upper": 0.1918447313066739
+        }
+      },
+      "r_ge_0.8": {
+        "0.5": {
+          "lower": 0.0034115353560113825,
+          "upper": 0.004133169442200556
+        },
+        "0.9": {
+          "lower": 0.010788222043243296,
+          "upper": 0.013070229392826774
+        },
+        "0.99": {
+          "lower": 0.03411535356045493,
+          "upper": 0.041331694422418894
+        }
+      }
+    },
+    "scaled": {
+      "all_stored": {
+        "0.5": {
+          "lower": 26.239215466565522,
+          "upper": 33.95481310057479
+        },
+        "0.9": {
+          "lower": 95.21455417609981,
+          "upper": 123.21223535145599
+        },
+        "0.99": {
+          "lower": 206.32641571458694,
+          "upper": 266.99635483489135
+        }
+      },
+      "r_ge_0.1": {
+        "0.5": {
+          "lower": 0.9195902658116029,
+          "upper": 1.1899942528589584
+        },
+        "0.9": {
+          "lower": 1.9927180787930197,
+          "upper": 2.578673513077022
+        },
+        "0.99": {
+          "lower": 4.318146341016261,
+          "upper": 5.5878900852415425
+        }
+      },
+      "r_ge_0.3": {
+        "0.5": {
+          "lower": 0.5491530101255799,
+          "upper": 0.7106305387137721
+        },
+        "0.9": {
+          "lower": 1.1899942528589584,
+          "upper": 1.5399100822229357
+        },
+        "0.99": {
+          "lower": 2.578673513077022,
+          "upper": 3.3369281675171156
+        }
+      },
+      "r_ge_0.5": {
+        "0.5": {
+          "lower": 0.3279384740592385,
+          "upper": 0.4243682365182628
+        },
+        "0.9": {
+          "lower": 0.9195902658116029,
+          "upper": 1.1899942528589584
+        },
+        "0.99": {
+          "lower": 1.9927180787930197,
+          "upper": 2.578673513077022
+        }
+      },
+      "r_ge_0.8": {
+        "0.5": {
+          "lower": 0.11694734792933739,
+          "upper": 0.15133552093462427
+        },
+        "0.9": {
+          "lower": 0.3279384740592385,
+          "upper": 0.4243682365182628
+        },
+        "0.99": {
+          "lower": 0.9195902658116029,
+          "upper": 1.1899942528589584
+        }
+      }
+    }
+  },
+  "scene_display": {
+    "central_window_quantiles": [
+      0.005,
+      0.995
+    ],
+    "bounds_low": [
+      -10.836835737228393,
+      -6.611216375827789,
+      -12.001421809196472
+    ],
+    "bounds_high": [
+      15.820355854034428,
+      7.702111749649051,
+      10.394162950515751
+    ],
+    "included_gaussians": 550784,
+    "excluded_from_zoom_only": 15164,
+    "sampling": "None; full-scene projection also provided."
+  }
+}

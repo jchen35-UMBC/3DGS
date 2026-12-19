@@ -1,0 +1,6 @@
+{
+  "model_sha256": "d016d8daf43510eee1e0e383258e78b92de10a3c96dfa9a187549d8d883afc2d",
+  "scores_sha256": "ffe043473f9869119f362b85fbc38ab6439ff0ff3554781be8dff98e48ae57cb",
+  "source": "runs\\garden_equal35_psnr_20261030\\pup_logdet_scores.npy",
+  "meaning": "Native PUP log-determinant scores used by the matched-count deletion controls; lower scores are removed first"
+}

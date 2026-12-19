@@ -1,0 +1,19 @@
+# edit these paths on another machine
+model = "../3DGS/results/garden_full_unnormalized/pup_80/point_cloud/iteration_35000/point_cloud.ply"
+scene = "../3DGS/data/360_v2/garden"
+pup_source = "/home/just1/src/gaussian-splatting-pup"
+gsplat_examples = "/home/just1/src/gsplat/examples"
+
+# fixed garden protocol
+images = "images_8_pup_exact"
+factor = 8
+test_every = 8
+white_background = false
+sample_pixels = 5000
+sample_seed = 0
+top_k = 24
+min_weight = 0.005
+min_views = 5
+neighbors = 18
+pixel_chunk = 2048
+percents = [1, 5, 10, 25, 30, 35]
